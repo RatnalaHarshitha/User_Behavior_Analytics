@@ -1,0 +1,201 @@
+User_ID,Page,Time_Spent,Clicks,Feature_Used,Bounce
+1,Cart,170,2,Filter,No
+2,Home,54,7,Search,No
+3,Profile,255,5,None,No
+4,Cart,127,4,Filter,Yes
+5,Product,68,5,Wishlist,Yes
+6,Profile,51,1,Search,Yes
+7,Product,166,11,Wishlist,No
+8,Profile,290,14,Search,No
+9,Home,250,12,Wishlist,No
+10,Home,78,15,Filter,Yes
+11,Cart,279,2,Filter,No
+12,Checkout,148,2,Add to Cart,No
+13,Profile,272,11,Search,No
+14,Profile,300,1,Add to Cart,No
+15,Home,227,13,Filter,Yes
+16,Home,271,8,None,No
+17,Profile,297,8,Add to Cart,Yes
+18,Profile,178,11,Filter,No
+19,Checkout,225,10,Search,No
+20,Cart,242,13,Search,No
+21,Home,244,9,None,Yes
+22,Home,12,8,Wishlist,No
+23,Cart,13,4,Wishlist,No
+24,Profile,139,6,Wishlist,No
+25,Checkout,138,15,Search,No
+26,Cart,262,2,Add to Cart,No
+27,Product,137,1,Search,Yes
+28,Cart,16,14,Search,No
+29,Home,214,11,Add to Cart,Yes
+30,Cart,196,6,Search,No
+31,Cart,146,10,Add to Cart,No
+32,Home,178,12,Wishlist,No
+33,Cart,31,15,Search,No
+34,Home,283,6,Wishlist,Yes
+35,Profile,269,2,Search,No
+36,Checkout,126,2,Wishlist,No
+37,Home,153,8,Wishlist,Yes
+38,Checkout,296,5,Wishlist,No
+39,Checkout,15,6,Filter,No
+40,Cart,262,7,Add to Cart,No
+41,Cart,112,4,None,No
+42,Profile,184,9,Wishlist,Yes
+43,Product,222,4,Filter,No
+44,Profile,55,6,Wishlist,Yes
+45,Product,221,15,Wishlist,Yes
+46,Cart,21,10,None,No
+47,Product,114,7,Wishlist,No
+48,Checkout,45,2,Filter,Yes
+49,Checkout,212,6,Filter,Yes
+50,Profile,280,11,Filter,Yes
+51,Product,191,10,None,Yes
+52,Profile,291,2,Wishlist,No
+53,Home,37,14,Search,No
+54,Profile,54,14,Search,Yes
+55,Cart,218,2,Wishlist,No
+56,Product,21,10,Filter,Yes
+57,Home,257,12,Wishlist,No
+58,Cart,15,8,Wishlist,No
+59,Product,227,14,Wishlist,No
+60,Profile,175,7,Add to Cart,No
+61,Checkout,153,13,Filter,No
+62,Home,61,1,Wishlist,Yes
+63,Product,229,5,Wishlist,No
+64,Cart,79,7,Filter,No
+65,Profile,73,5,Add to Cart,Yes
+66,Cart,225,8,Add to Cart,No
+67,Product,259,1,Search,No
+68,Checkout,202,10,Wishlist,No
+69,Checkout,236,2,None,No
+70,Product,22,9,Add to Cart,No
+71,Product,147,15,None,No
+72,Cart,210,7,None,No
+73,Checkout,135,1,Search,No
+74,Profile,45,15,Add to Cart,No
+75,Product,255,8,Search,No
+76,Home,285,9,None,No
+77,Profile,177,9,Search,No
+78,Product,43,12,Filter,Yes
+79,Cart,186,11,None,No
+80,Product,159,7,Search,Yes
+81,Home,6,4,Wishlist,Yes
+82,Home,74,5,Add to Cart,No
+83,Checkout,131,13,Search,No
+84,Profile,110,13,Filter,No
+85,Product,245,9,Search,Yes
+86,Profile,239,5,None,No
+87,Profile,176,2,Wishlist,Yes
+88,Cart,155,11,Search,Yes
+89,Checkout,252,9,Search,Yes
+90,Cart,98,5,Search,No
+91,Home,106,13,None,No
+92,Product,88,4,Add to Cart,No
+93,Cart,55,2,None,No
+94,Home,158,12,None,Yes
+95,Cart,105,4,None,No
+96,Profile,17,10,Wishlist,No
+97,Home,258,12,Filter,No
+98,Checkout,28,11,None,No
+99,Home,136,12,Search,Yes
+100,Cart,67,14,Add to Cart,No
+101,Cart,111,14,Add to Cart,Yes
+102,Profile,178,14,Search,No
+103,Product,9,8,Search,No
+104,Profile,261,2,None,Yes
+105,Cart,285,1,Wishlist,No
+106,Product,89,7,Search,No
+107,Product,145,14,Search,Yes
+108,Product,70,8,None,Yes
+109,Home,147,4,Search,No
+110,Product,167,15,Search,Yes
+111,Profile,63,7,Search,No
+112,Home,216,7,Wishlist,Yes
+113,Checkout,168,2,Add to Cart,No
+114,Checkout,19,15,Search,No
+115,Cart,162,11,Filter,No
+116,Checkout,129,5,Add to Cart,No
+117,Checkout,254,14,Wishlist,No
+118,Checkout,221,1,Filter,Yes
+119,Cart,273,4,Wishlist,No
+120,Checkout,122,6,Search,Yes
+121,Profile,190,8,None,No
+122,Home,110,6,Search,No
+123,Home,283,2,None,No
+124,Checkout,72,4,Add to Cart,No
+125,Cart,17,6,None,Yes
+126,Profile,141,1,Filter,Yes
+127,Checkout,235,14,Filter,Yes
+128,Product,103,9,None,Yes
+129,Cart,136,11,None,No
+130,Cart,16,14,Wishlist,No
+131,Checkout,201,1,None,Yes
+132,Product,233,10,Add to Cart,No
+133,Checkout,128,13,Wishlist,No
+134,Profile,288,7,Search,No
+135,Product,88,1,None,No
+136,Product,117,13,Filter,No
+137,Profile,53,9,Filter,No
+138,Cart,246,7,Filter,Yes
+139,Profile,80,7,None,No
+140,Home,137,6,Search,Yes
+141,Checkout,264,11,Filter,No
+142,Cart,96,15,Search,No
+143,Product,48,7,None,No
+144,Cart,228,12,Search,Yes
+145,Profile,182,2,Search,Yes
+146,Cart,173,15,Search,No
+147,Checkout,168,4,Filter,No
+148,Cart,60,6,None,No
+149,Checkout,107,14,Add to Cart,No
+150,Cart,6,10,Add to Cart,No
+151,Checkout,54,1,Search,Yes
+152,Checkout,261,3,Wishlist,No
+153,Product,253,2,Search,No
+154,Home,206,3,Filter,Yes
+155,Checkout,272,5,Wishlist,No
+156,Checkout,21,4,None,No
+157,Profile,12,12,Add to Cart,No
+158,Cart,5,2,Filter,No
+159,Cart,194,6,None,No
+160,Home,173,2,Wishlist,No
+161,Profile,177,9,Search,No
+162,Checkout,218,4,Add to Cart,No
+163,Product,285,13,Filter,No
+164,Cart,243,5,Add to Cart,Yes
+165,Checkout,297,15,Add to Cart,No
+166,Checkout,51,15,Search,No
+167,Home,248,14,Filter,No
+168,Home,271,10,Search,No
+169,Cart,199,3,Filter,Yes
+170,Home,275,15,None,No
+171,Checkout,258,4,Wishlist,Yes
+172,Cart,254,4,None,Yes
+173,Checkout,163,10,None,No
+174,Cart,70,4,Add to Cart,No
+175,Checkout,27,10,Filter,No
+176,Cart,289,7,None,Yes
+177,Checkout,214,14,Search,Yes
+178,Profile,28,15,Filter,No
+179,Product,142,12,Filter,No
+180,Checkout,145,12,Wishlist,No
+181,Cart,46,7,None,No
+182,Product,24,14,None,No
+183,Cart,117,12,Wishlist,No
+184,Product,173,11,Search,No
+185,Checkout,279,4,None,No
+186,Home,17,3,Add to Cart,Yes
+187,Cart,22,5,None,No
+188,Checkout,28,10,Filter,No
+189,Cart,130,14,Search,No
+190,Checkout,85,4,Wishlist,No
+191,Checkout,127,9,Add to Cart,No
+192,Cart,130,2,Add to Cart,No
+193,Checkout,198,1,Filter,No
+194,Checkout,155,15,Search,No
+195,Profile,244,5,Filter,Yes
+196,Profile,299,5,Filter,No
+197,Cart,65,9,Wishlist,No
+198,Profile,106,3,Search,No
+199,Product,100,12,Wishlist,No
+200,Cart,53,1,Wishlist,No
